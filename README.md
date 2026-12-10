@@ -77,7 +77,7 @@ make run IMG=photo.jpg N=100 P=8 T=2 F=blue
 
 Output  
 
-Frames: frame0.jpg, frame1.jpg, ... ( `<prefix>``<number>`.jpg)  
+Frames: frame0.jpg, frame1.jpg, ... (&lt;prefix&gt;&lt;number.jpg&gt;)  
 Movie: movie.mp4 (or the name given with -m)  
 When the run finishes, the program prints the total elapsed time. Try different -p and -t values to compare how multiprocessing and multithreading affect speed. 
 
