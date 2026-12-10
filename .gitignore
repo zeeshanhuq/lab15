@@ -1,6 +1,5 @@
 *.o
 *.d
-input.jpg
 frame[0-9]*.jpg
 imgmovie
 movie.mp4
